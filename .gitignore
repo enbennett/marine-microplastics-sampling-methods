@@ -1,0 +1,9 @@
+.DS_Store
+.ipynb_checkpoints/
+.Rhistory
+.RData
+.Renviron
+.env
+/Marine_Microplastic.csv
+/treemap.png
+/mediterranean.png
